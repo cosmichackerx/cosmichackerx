@@ -283,7 +283,7 @@ Current XP Target: Exploit dev · Cloud security · CVE #1
 </div>
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [WiFi Password Tester v1.0.0](https://github.com/cosmichackerx/wifi-password-tester/releases/tag/v1.0.0) in [cosmichackerx/wifi-password-tester](https://github.com/cosmichackerx/wifi-password-tester)
+1. 🎉 Merged PR [#5952](https://github.com/amir20/dozzle/pull/5952) in [amir20/dozzle](https://github.com/amir20/dozzle)
 <!--END_SECTION:activity-->
 
 ---
